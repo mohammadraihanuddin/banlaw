@@ -1,14 +1,9 @@
-# Large data and archives (keep out of git)
 *.zip
 blad_dataset/
 corpus_segments.jsonl
 Contextualized_Bangladesh_Legal_Acts.json
-
-# Secrets and environment
 .env
 .venv/
 *.key
-
-# Python
 __pycache__/
 *.pyc
