@@ -1,0 +1,62 @@
+[
+  {
+    "id": "CAT-01",
+    "name": "Statutory Legislation",
+    "name_bn": "আইন ও সংবিধিবদ্ধ বিধান"
+  },
+  {
+    "id": "CAT-02",
+    "name": "Civil Courts & Jurisdiction",
+    "name_bn": "দেওয়ানি আদালত ও এখতিয়ার"
+  },
+  {
+    "id": "CAT-03",
+    "name": "Pleadings & Plaint Filing",
+    "name_bn": "আরজি ও লিখিত জবাব প্রস্তুত"
+  },
+  {
+    "id": "CAT-04",
+    "name": "Summons & Process Service",
+    "name_bn": "সমন জারি ও উপস্থিতি"
+  },
+  {
+    "id": "CAT-05",
+    "name": "Interim Injunctions & Orders",
+    "name_bn": "অস্থায়ী নিষেধাজ্ঞা ও মধ্যবর্তী আদেশ"
+  },
+  {
+    "id": "CAT-06",
+    "name": "Trial & Evidence Admissibility",
+    "name_bn": "বিচার ও সাক্ষ্যগ্রহণ"
+  },
+  {
+    "id": "CAT-07",
+    "name": "Judgments, Decrees & Orders",
+    "name_bn": "রায় ও ডিক্রি"
+  },
+  {
+    "id": "CAT-08",
+    "name": "Execution of Decrees",
+    "name_bn": "ডিক্রি জারি ও কার্যকরীকরণ"
+  },
+  {
+    "id": "CAT-09",
+    "name": "Appeals, Revision & Review",
+    "name_bn": "আপিল, রিভিশন ও রিভিউ"
+  },
+  {
+    "id": "CAT-10",
+    "name": "Specific Relief & Injunction",
+    "name_bn": "সুনির্দিষ্ট প্রতিকার ও চুক্তি প্রবলকরণ"
+  },
+  {
+    "id": "CAT-11",
+    "name": "Land Title & Partition Disputes",
+    "name_bn": "স্বত্ব ও বাটোয়ারা মোকদ্দমা"
+  },
+  {
+    "id": "CAT-12",
+    "name": "Commercial & Contract Law",
+    "name_bn": "বাণিজ্যিক ও চুক্তিভিত্তিক বিরোধ"
+  }
+]

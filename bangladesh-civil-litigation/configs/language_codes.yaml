@@ -1,0 +1,15 @@
+languages:
+  bn:
+    iso_639_1: "bn"
+    iso_639_3: "ben"
+    english_name: "Bengali"
+    native_name: "বাংলা"
+    script: "Bengali (Beng)"
+    is_primary_official: true
+  en:
+    iso_639_1: "en"
+    iso_639_3: "eng"
+    english_name: "English"
+    native_name: "English"
+    script: "Latin (Latn)"
+    is_primary_official: true

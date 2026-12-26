@@ -1,0 +1,23 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "name": "Bangladesh Civil Litigation Dataset",
+  "description": "Comprehensive bilingual legal dataset covering civil procedure, statutory provisions, and judicial precedents of Bangladesh.",
+  "creator": {
+    "@type": "Person",
+    "name": "Afzal Hosen Mandal",
+    "jobTitle": "Lawyer, Legal Researcher, Legal Tech Enthusiast",
+    "worksFor": {
+      "@type": "Organization",
+      "name": "Afzal & Associates"
+    },
+    "url": "https://advafzal.blogspot.com/"
+  },
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "keywords": [
+    "Bangladesh Law",
+    "Civil Litigation",
+    "CPC 1908",
+    "Legal NLP"
+  ]
+}

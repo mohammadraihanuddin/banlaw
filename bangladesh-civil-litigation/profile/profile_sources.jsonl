@@ -1,0 +1,3 @@
+{"source_id": "SRC-WEB-001", "type": "official_blog", "url": "https://advafzal.blogspot.com/", "verified": true, "evidence": "Author blog containing practice commentary, Narsingdi court notes, and contact details."}
+{"source_id": "SRC-HF-001", "type": "huggingface_user", "url": "https://huggingface.co/advafzal", "verified": true, "evidence": "Registered Hugging Face user handle 'advafzal'."}
+{"source_id": "SRC-GH-001", "type": "github_candidate", "url": "https://github.com/afzal-hosen-mandal", "verified": false, "evidence": "Account handle matches author identity; direct commit/key verification scheduled."}

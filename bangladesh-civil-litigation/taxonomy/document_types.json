@@ -1,0 +1,37 @@
+[
+  {
+    "type_id": "DOC-PLAINT",
+    "name": "Plaint (আরজি)",
+    "governing_rule": "CPC Order VII Rule 1"
+  },
+  {
+    "type_id": "DOC-WS",
+    "name": "Written Statement (লিখিত জবাব)",
+    "governing_rule": "CPC Order VIII Rule 1"
+  },
+  {
+    "type_id": "DOC-INJ-APP",
+    "name": "Temporary Injunction Application (অস্থায়ী নিষেধাজ্ঞার দরখাস্ত)",
+    "governing_rule": "CPC Order XXXIX Rules 1 & 2"
+  },
+  {
+    "type_id": "DOC-AFFIDAVIT",
+    "name": "Affidavit (হলফনামা)",
+    "governing_rule": "CPC Order XIX"
+  },
+  {
+    "type_id": "DOC-VAKALATNAMA",
+    "name": "Vakalatnama (ওকালতনামা)",
+    "governing_rule": "Civil Court Practice Rules"
+  },
+  {
+    "type_id": "DOC-DECREE",
+    "name": "Civil Decree (দেওয়ানি ডিক্রি)",
+    "governing_rule": "CPC Order XX Rule 6"
+  },
+  {
+    "type_id": "DOC-EXECUTION-PET",
+    "name": "Execution Petition (জারি মোকদ্দমার দরখাস্ত)",
+    "governing_rule": "CPC Order XXI Rule 11"
+  }
+]

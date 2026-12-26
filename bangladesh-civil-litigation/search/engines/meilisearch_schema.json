@@ -1,0 +1,21 @@
+{
+  "displayedAttributes": [
+    "*"
+  ],
+  "searchableAttributes": [
+    "title",
+    "title_bn",
+    "content_en",
+    "content_bn",
+    "citation",
+    "ratio_decidendi"
+  ],
+  "filterableAttributes": [
+    "domain_code",
+    "verification_status",
+    "language"
+  ],
+  "sortableAttributes": [
+    "created_at"
+  ]
+}

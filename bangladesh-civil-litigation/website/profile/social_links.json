@@ -1,0 +1,82 @@
+{
+  "profile_id": "PERSON-AFZAL-HOSEN-MANDAL",
+  "name": "Afzal Hosen Mandal",
+  "professional_title": [
+    "Lawyer",
+    "Legal Researcher",
+    "Legal Tech Enthusiast"
+  ],
+  "organization": "Afzal & Associates",
+  "practice_area_location": "Narsingdi Judge Court area, Bangladesh",
+  "jurisdiction": "Bangladesh",
+  "tagline": "Justice Through Knowledge. Advocacy Through Integrity.",
+  "links": [
+    {
+      "platform": "Website",
+      "url": "https://advafzal.blogspot.com/",
+      "verification_status": "found_in_search",
+      "verification_method": "public_search_and_metadata",
+      "notes": "Primary legal commentary blog and research portal."
+    },
+    {
+      "platform": "Hugging Face",
+      "url": "https://huggingface.co/advafzal",
+      "verification_status": "found_in_search",
+      "verification_method": "public_search_and_metadata",
+      "notes": "Target organization and user namespace for dataset deployment."
+    },
+    {
+      "platform": "GitHub",
+      "url": "https://github.com/afzal-hosen-mandal",
+      "verification_status": "needs_direct_verification",
+      "verification_method": "pending_oauth_or_commit_audit",
+      "notes": "Candidate developer profile for code mirror."
+    },
+    {
+      "platform": "LinkedIn",
+      "url": "https://www.linkedin.com/in/afzalhosentipu/",
+      "verification_status": "needs_direct_verification",
+      "verification_method": "candidate_url_audit_pending",
+      "notes": "Candidate professional network profile."
+    },
+    {
+      "platform": "Facebook",
+      "url": "https://www.facebook.com/storieswithafzal",
+      "verification_status": "needs_direct_verification",
+      "verification_method": "candidate_url_audit_pending",
+      "notes": "Candidate public page."
+    },
+    {
+      "platform": "X (Twitter)",
+      "url": "https://twitter.com/afzal_tipu",
+      "verification_status": "needs_direct_verification",
+      "verification_method": "candidate_url_audit_pending",
+      "notes": "Candidate social microblog handle."
+    },
+    {
+      "platform": "YouTube",
+      "url": "https://youtube.com/@afzaltipu",
+      "verification_status": "needs_direct_verification",
+      "verification_method": "candidate_url_audit_pending",
+      "notes": "Candidate legal video lecture and explainer channel."
+    },
+    {
+      "platform": "Instagram",
+      "url": "https://www.instagram.com/afzal_tipu/",
+      "verification_status": "needs_direct_verification",
+      "verification_method": "candidate_url_audit_pending",
+      "notes": "Candidate social profile."
+    },
+    {
+      "platform": "Ask.fm",
+      "url": "https://app.ask.fm/afzalhosen",
+      "verification_status": "needs_direct_verification",
+      "verification_method": "candidate_url_audit_pending",
+      "notes": "Candidate public Q&A profile."
+    }
+  ],
+  "primary_contact_email": "advafzalhosen@gmail.com",
+  "social_links_file": "social_links.json",
+  "profile_source_file": "profile_sources.jsonl",
+  "last_verified_at": null
+}

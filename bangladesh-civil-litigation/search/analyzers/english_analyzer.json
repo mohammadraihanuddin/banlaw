@@ -1,0 +1,13 @@
+{
+  "analyzer_name": "english_legal_analyzer",
+  "char_filters": [
+    "html_strip"
+  ],
+  "tokenizer": "standard",
+  "filters": [
+    "lowercase",
+    "legal_synonyms",
+    "english_stop",
+    "porter_stem"
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "CivilProcedureRecord",
+  "type": "object",
+  "allOf": [
+    {
+      "$ref": "common.schema.json"
+    }
+  ],
+  "required": [
+    "stage_name",
+    "cpc_order",
+    "cpc_rule",
+    "procedural_steps"
+  ],
+  "properties": {
+    "stage_name": {
+      "type": "string"
+    },
+    "stage_name_bn": {
+      "type": "string"
+    },
+    "cpc_order": {
+      "type": "string"
+    },
+    "cpc_rule": {
+      "type": "string"
+    },
+    "statutory_time_limit_days": {
+      "type": [
+        "integer",
+        "null"
+      ]
+    },
+    "required_court_fee": {
+      "type": "string"
+    },
+    "procedural_steps": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "common_objections": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  }
+}

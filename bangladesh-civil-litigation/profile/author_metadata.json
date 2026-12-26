@@ -1,0 +1,24 @@
+{
+  "author_id": "AUTHOR-001",
+  "canonical_name": "Afzal Hosen Mandal",
+  "courtesy_title": "Advocate",
+  "name_bengali": "এডভোকেট আফজাল হোসেন মন্ডল",
+  "firm_name": "Afzal & Associates",
+  "court_division": "Civil Division",
+  "jurisdiction_country": "Bangladesh",
+  "core_competencies": [
+    "Civil Procedure Code (CPC 1908)",
+    "Specific Relief & Injunctions",
+    "Land Title & Partition Litigation",
+    "Evidentiary Scrutiny (Evidence Act 1872)",
+    "Bilingual Legal NLP & Terminology Alignment"
+  ],
+  "dataset_roles": [
+    "Principal Investigator",
+    "Legal Domain Lead",
+    "Taxonomy Architect",
+    "Chief Legal Verifier"
+  ],
+  "orc_id": null,
+  "created_at": "2026-10-14T00:00:00Z"
+}

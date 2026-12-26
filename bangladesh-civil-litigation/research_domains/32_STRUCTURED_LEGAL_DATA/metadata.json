@@ -1,0 +1,11 @@
+{
+  "domain_code": "32",
+  "domain_slug": "32_STRUCTURED_LEGAL_DATA",
+  "title_en": "Structured Machine-Readable Legal Datasets (JSON/JSONL/Parquet)",
+  "title_bn": "কাঠামোগত আইনি উপাত্ত",
+  "governing_jurisdiction": "Bangladesh",
+  "primary_law_reference": "Code of Civil Procedure 1908 & Subordinate Judicial Enactments",
+  "verification_status": "source_verified",
+  "curator": "Afzal Hosen Mandal, Lawyer & Legal Researcher",
+  "last_updated": "2026-10-14"
+}

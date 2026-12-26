@@ -1,0 +1,4 @@
+change_id,source_id,date,change_type,summary
+CHG-001,SRC-BDLAWS-01,2024-03-01,Statutory Amendment,Civil Courts (Amendment) Act pecuniary limits update
+CHG-002,SRC-BDLAWS-01,2023-11-15,New Enactment,Family Courts Act 2023 replaces 1985 Act
+CHG-003,SRC-SCBD-01,2025-06-20,Full Bench Precedent,Appellate Division ruling on Order VII Rule 11 rejection parameters

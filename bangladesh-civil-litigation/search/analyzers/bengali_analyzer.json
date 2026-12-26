@@ -1,0 +1,13 @@
+{
+  "analyzer_name": "bengali_legal_analyzer",
+  "char_filters": [
+    "html_strip",
+    "bengali_unicode_normalizer"
+  ],
+  "tokenizer": "standard",
+  "filters": [
+    "lowercase",
+    "bengali_stop",
+    "bengali_stemmer"
+  ]
+}

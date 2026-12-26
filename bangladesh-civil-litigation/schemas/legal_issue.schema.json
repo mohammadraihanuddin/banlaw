@@ -1,0 +1,38 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "LegalIssueRecord",
+  "type": "object",
+  "allOf": [
+    {
+      "$ref": "common.schema.json"
+    }
+  ],
+  "required": [
+    "issue_statement",
+    "relevant_statute",
+    "procedural_solution"
+  ],
+  "properties": {
+    "issue_statement": {
+      "type": "string"
+    },
+    "issue_statement_bn": {
+      "type": "string"
+    },
+    "relevant_statute": {
+      "type": "string"
+    },
+    "statutory_section": {
+      "type": "string"
+    },
+    "procedural_solution": {
+      "type": "string"
+    },
+    "remedy_available": {
+      "type": "string"
+    },
+    "limitation_period": {
+      "type": "string"
+    }
+  }
+}

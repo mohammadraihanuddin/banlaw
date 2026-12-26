@@ -1,0 +1,23 @@
+splits:
+  train:
+    description: "Core statutory provisions, procedural rules, and standard pleadings"
+    file_patterns:
+      - "data/processed/legislation/records.jsonl"
+      - "data/processed/civil_procedure/records.jsonl"
+      - "data/processed/evidence/records.jsonl"
+      - "data/processed/remedies/records.jsonl"
+      - "data/processed/legal_forms/records.jsonl"
+    split_ratio: 0.70
+  validation:
+    description: "Complex legal issues, bilingual terminology pairs, and procedural exceptions"
+    file_patterns:
+      - "data/processed/legal_issues/records.jsonl"
+      - "data/processed/bilingual_records/records.jsonl"
+    split_ratio: 0.15
+  test:
+    description: "High-value judicial case law, citation tests, and benchmark QA queries"
+    file_patterns:
+      - "data/processed/case_law/records.jsonl"
+      - "data/evaluation/retrieval_queries.jsonl"
+      - "data/evaluation/answerability_examples.jsonl"
+    split_ratio: 0.15

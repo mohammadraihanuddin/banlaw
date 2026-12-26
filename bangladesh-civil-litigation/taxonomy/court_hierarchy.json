@@ -1,0 +1,37 @@
+[
+  {
+    "level": 1,
+    "court": "Appellate Division of the Supreme Court of Bangladesh",
+    "jurisdiction": "Apex constitutional and civil appellate review"
+  },
+  {
+    "level": 2,
+    "court": "High Court Division of the Supreme Court of Bangladesh",
+    "jurisdiction": "Original, appellate, revisionary, and constitutional writ jurisdiction"
+  },
+  {
+    "level": 3,
+    "court": "District Judge Court",
+    "jurisdiction": "Principal district civil court with original, appellate, and transfer powers"
+  },
+  {
+    "level": 4,
+    "court": "Additional District Judge Court",
+    "jurisdiction": "Disposal of transferred appeals and designated original suits"
+  },
+  {
+    "level": 5,
+    "court": "Joint District Judge Court",
+    "jurisdiction": "Original civil suits with valuation above 25,00,000 BDT to unlimited"
+  },
+  {
+    "level": 6,
+    "court": "Senior Assistant Judge Court",
+    "jurisdiction": "Original civil suits with pecuniary jurisdiction from 15,00,001 BDT up to 25,00,000 BDT"
+  },
+  {
+    "level": 7,
+    "court": "Assistant Judge Court",
+    "jurisdiction": "Original civil suits with pecuniary jurisdiction up to 15,00,000 BDT"
+  }
+]

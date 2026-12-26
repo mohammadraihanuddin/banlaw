@@ -1,0 +1,36 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "GlossaryRecord",
+  "type": "object",
+  "allOf": [
+    {
+      "$ref": "common.schema.json"
+    }
+  ],
+  "required": [
+    "term_en",
+    "term_bn",
+    "definition_en",
+    "definition_bn"
+  ],
+  "properties": {
+    "term_en": {
+      "type": "string"
+    },
+    "term_bn": {
+      "type": "string"
+    },
+    "transliteration": {
+      "type": "string"
+    },
+    "definition_en": {
+      "type": "string"
+    },
+    "definition_bn": {
+      "type": "string"
+    },
+    "statutory_context": {
+      "type": "string"
+    }
+  }
+}

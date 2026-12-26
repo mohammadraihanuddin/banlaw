@@ -1,0 +1,32 @@
+{
+  "name": "bangladesh_civil_litigation",
+  "fields": [
+    {
+      "name": "record_id",
+      "type": "string"
+    },
+    {
+      "name": "domain_code",
+      "type": "string",
+      "facet": true
+    },
+    {
+      "name": "title",
+      "type": "string"
+    },
+    {
+      "name": "title_bn",
+      "type": "string"
+    },
+    {
+      "name": "content",
+      "type": "string"
+    },
+    {
+      "name": "verification_status",
+      "type": "string",
+      "facet": true
+    }
+  ],
+  "default_sorting_field": "record_id"
+}

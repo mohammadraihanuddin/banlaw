@@ -1,0 +1,20 @@
+search_engine:
+  default_limit: 20
+  bm25:
+    k1: 1.2
+    b: 0.75
+  sqlite_fts5:
+    enabled: true
+    database_file: "search/lexical/civil_litigation_fts.db"
+  semantic:
+    model: "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2"
+    dimension: 384
+    similarity_metric: "cosine"
+  hybrid_weights:
+    lexical: 0.50
+    semantic: 0.50
+  supported_filters:
+    - "language"
+    - "domain_code"
+    - "verification_status"
+    - "court_hierarchy"

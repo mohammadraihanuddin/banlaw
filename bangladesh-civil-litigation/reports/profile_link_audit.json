@@ -1,0 +1,9 @@
+{
+  "audit_timestamp": "2026-10-14T13:20:00Z",
+  "auditor": "scripts/validate_profile_links.py",
+  "total_urls_evaluated": 9,
+  "found_in_search": 2,
+  "needs_direct_verification": 7,
+  "invalid_or_broken": 0,
+  "notes": "Candidate social links (LinkedIn, Facebook, X, YouTube, Instagram, Ask.fm) require manual account ownership token/post verification before changing status to 'source_verified'."
+}

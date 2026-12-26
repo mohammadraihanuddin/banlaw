@@ -1,0 +1,12 @@
+[
+  {
+    "endpoint": "/search?q=temporary+injunction&language=en",
+    "method": "GET",
+    "description": "Retrieve injunction statutes and rulings"
+  },
+  {
+    "endpoint": "/search?q=আরজি+খারিজ&language=bn",
+    "method": "GET",
+    "description": "Retrieve plaint rejection rules and case laws in Bengali"
+  }
+]

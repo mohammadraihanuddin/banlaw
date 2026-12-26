@@ -1,0 +1,43 @@
+{
+  "settings": {
+    "number_of_shards": 1,
+    "analysis": {
+      "analyzer": {
+        "bengali_legal": {
+          "tokenizer": "standard",
+          "filter": [
+            "lowercase",
+            "bengali_stop"
+          ]
+        }
+      }
+    }
+  },
+  "mappings": {
+    "properties": {
+      "record_id": {
+        "type": "keyword"
+      },
+      "domain_code": {
+        "type": "keyword"
+      },
+      "title": {
+        "type": "text"
+      },
+      "title_bn": {
+        "type": "text",
+        "analyzer": "bengali_legal"
+      },
+      "content_en": {
+        "type": "text"
+      },
+      "content_bn": {
+        "type": "text",
+        "analyzer": "bengali_legal"
+      },
+      "verification_status": {
+        "type": "keyword"
+      }
+    }
+  }
+}

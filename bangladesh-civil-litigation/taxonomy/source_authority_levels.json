@@ -1,0 +1,22 @@
+[
+  {
+    "tier": "Tier-1",
+    "description": "Official Gazette & Primary Statutes published by BG Press or Ministry of Law",
+    "authority_weight": 1.0
+  },
+  {
+    "tier": "Tier-2",
+    "description": "Judicial Opinions of the Appellate & High Court Divisions published in Official Law Reports",
+    "authority_weight": 0.95
+  },
+  {
+    "tier": "Tier-3",
+    "description": "Rules, Gazette Notifications, and Subordinate Judicial Practice Directions",
+    "authority_weight": 0.9
+  },
+  {
+    "tier": "Tier-4",
+    "description": "Peer-Reviewed Commentaries, Treatise Analysis & Bar Association Publications",
+    "authority_weight": 0.8
+  }
+]

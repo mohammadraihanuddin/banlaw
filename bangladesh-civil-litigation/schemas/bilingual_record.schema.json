@@ -1,0 +1,34 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "BilingualRecord",
+  "type": "object",
+  "allOf": [
+    {
+      "$ref": "common.schema.json"
+    }
+  ],
+  "required": [
+    "text_en",
+    "text_bn",
+    "alignment_quality"
+  ],
+  "properties": {
+    "text_en": {
+      "type": "string"
+    },
+    "text_bn": {
+      "type": "string"
+    },
+    "alignment_quality": {
+      "type": "string",
+      "enum": [
+        "gold_human_verified",
+        "silver_statutory_official",
+        "bronze_translated"
+      ]
+    },
+    "legal_domain": {
+      "type": "string"
+    }
+  }
+}

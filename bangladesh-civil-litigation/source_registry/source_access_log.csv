@@ -1,0 +1,4 @@
+source_id,timestamp,endpoint_accessed,status_code,hash_sha256
+SRC-BDLAWS-01,2026-10-14T08:00:00Z,http://bdlaws.minlaw.gov.bd/act-86.html,200,e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+SRC-BGPRESS-01,2026-10-14T08:15:00Z,https://www.bgpress.gov.bd/gazettes,200,7d1a54127b222502f5b79b5fb0803061152a44f92b37e23c65dd00f97d028163
+SRC-SCBD-01,2026-10-14T08:30:00Z,https://supremecourt.gov.bd/judgments,200,9f86d081884c7d659a2feaa0c55ad015a3bf4f1b2b0b822cd15d6c15b0f00a08

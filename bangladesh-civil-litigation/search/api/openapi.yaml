@@ -1,0 +1,28 @@
+openapi: 3.0.3
+info:
+  title: Bangladesh Civil Litigation Search API
+  version: 1.0.0
+  description: Public search and retrieval API specification for legal informatics research.
+paths:
+  /search:
+    get:
+      summary: Search civil litigation records
+      parameters:
+        - name: q
+          in: query
+          required: true
+          schema:
+            type: string
+        - name: language
+          in: query
+          schema:
+            type: string
+            enum: [bn, en, all]
+        - name: limit
+          in: query
+          schema:
+            type: integer
+            default: 10
+      responses:
+        '200':
+          description: Search results returned successfully.

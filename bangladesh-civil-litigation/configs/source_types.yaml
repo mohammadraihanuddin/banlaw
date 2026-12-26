@@ -1,0 +1,16 @@
+source_types:
+  - id: "official_gazette"
+    name: "Bangladesh Government Press Gazette"
+    authority_score: 1.0
+  - id: "bdlaws_portal"
+    name: "Legislative and Parliamentary Affairs Division (bdlaws)"
+    authority_score: 0.95
+  - id: "supreme_court_report"
+    name: "Official Supreme Court Law Report (DLR, BLD, BLC, MLR, ALR)"
+    authority_score: 0.95
+  - id: "subordinate_court_order"
+    name: "Subordinate Court Certified Order / Decree"
+    authority_score: 0.85
+  - id: "standard_treatise"
+    name: "Peer-reviewed Legal Commentary (Mulla, Mahmudul Islam, etc.)"
+    authority_score: 0.80

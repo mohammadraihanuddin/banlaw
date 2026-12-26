@@ -1,0 +1,15 @@
+{
+  "architecture_name": "Bangladesh Civil Litigation Hybrid Search Architecture",
+  "version": "1.0.0",
+  "modalities": [
+    "lexical_bm25",
+    "sqlite_fts5",
+    "dense_vector_semantic"
+  ],
+  "text_processing": {
+    "bengali_tokenizer": "ICU / Bengali Avro Normalizer with stopword filtering",
+    "english_tokenizer": "Standard legal stemmer / Porter stemmer"
+  },
+  "index_shards": 1,
+  "default_retrieval_k": 20
+}

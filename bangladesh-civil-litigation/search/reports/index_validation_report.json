@@ -1,0 +1,10 @@
+{
+  "status": "passed",
+  "total_indexed_documents": 14,
+  "index_types": [
+    "sqlite_fts5",
+    "bm25_memory"
+  ],
+  "bengali_tokenization_integrity": "100% valid UTF-8",
+  "generated_at": "2026-10-14T12:00:00Z"
+}

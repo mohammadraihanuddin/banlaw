@@ -1,0 +1,27 @@
+[
+  {
+    "code": "pending",
+    "label": "Pending Initial Review",
+    "publishable": false
+  },
+  {
+    "code": "source_verified",
+    "label": "Matched Official Primary Source",
+    "publishable": true
+  },
+  {
+    "code": "legally_reviewed",
+    "label": "Audited by Practicing Advocate",
+    "publishable": true
+  },
+  {
+    "code": "needs_correction",
+    "label": "Flagged for Errata or Amendment",
+    "publishable": false
+  },
+  {
+    "code": "unknown",
+    "label": "Unverified Historical Record",
+    "publishable": false
+  }
+]

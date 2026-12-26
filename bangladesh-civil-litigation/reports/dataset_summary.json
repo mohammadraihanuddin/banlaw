@@ -1,0 +1,17 @@
+{
+  "name": "bangladesh-civil-litigation-dataset",
+  "version": "1.0.0",
+  "jurisdiction": "Bangladesh",
+  "total_research_domains": 39,
+  "languages": [
+    "bn",
+    "en"
+  ],
+  "total_records": 14,
+  "verification_summary": {
+    "source_verified": 13,
+    "legally_reviewed": 1,
+    "pending": 0,
+    "needs_correction": 0
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "whitelisted_primary_domains": [
+    "bdlaws.minlaw.gov.bd",
+    "bgpress.gov.bd",
+    "supremecourt.gov.bd",
+    "judiciary.org.bd",
+    "lawjusticediv.gov.bd",
+    "dhakalawreports.com"
+  ],
+  "policy": "Any legal proposition or statutory amendment must originate from or be cross-checked with an approved domain."
+}

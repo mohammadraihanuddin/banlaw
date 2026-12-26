@@ -1,0 +1,32 @@
+{
+  "profile_id": "PERSON-AFZAL-HOSEN-MANDAL",
+  "name": "Afzal Hosen Mandal",
+  "name_bn": "আফজাল হোসেন মন্ডল",
+  "professional_title": [
+    "Lawyer",
+    "Legal Researcher",
+    "Legal Tech Enthusiast"
+  ],
+  "organization": "Afzal & Associates",
+  "practice_area_location": "Narsingdi Judge Court area, Bangladesh",
+  "bar_association": "Narsingdi District Bar Association (candidate / subject to periodic roll verification)",
+  "jurisdiction": "Bangladesh",
+  "tagline": "Justice Through Knowledge. Advocacy Through Integrity.",
+  "primary_website": {
+    "url": "https://advafzal.blogspot.com/",
+    "verification_status": "found_in_search"
+  },
+  "huggingface_profile": {
+    "url": "https://huggingface.co/advafzal",
+    "verification_status": "found_in_search"
+  },
+  "github_profile": {
+    "url": "https://github.com/afzal-hosen-mandal",
+    "verification_status": "needs_direct_verification"
+  },
+  "primary_contact_email": "advafzalhosen@gmail.com",
+  "social_links_file": "social_links.json",
+  "profile_source_file": "profile_sources.jsonl",
+  "last_verified_at": null,
+  "verification_notes": "Public search metadata identifies legal research blogging and Hugging Face handle. GitHub repository creation pending verification."
+}

@@ -1,0 +1,57 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "ProfileSchema",
+  "type": "object",
+  "required": [
+    "profile_id",
+    "name",
+    "professional_title",
+    "organization",
+    "jurisdiction"
+  ],
+  "properties": {
+    "profile_id": {
+      "type": "string"
+    },
+    "name": {
+      "type": "string"
+    },
+    "professional_title": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "organization": {
+      "type": "string"
+    },
+    "practice_area_location": {
+      "type": "string"
+    },
+    "jurisdiction": {
+      "type": "string"
+    },
+    "tagline": {
+      "type": "string"
+    },
+    "primary_website": {
+      "type": "object"
+    },
+    "huggingface_profile": {
+      "type": "object"
+    },
+    "github_profile": {
+      "type": "object"
+    },
+    "primary_contact_email": {
+      "type": "string",
+      "format": "email"
+    },
+    "last_verified_at": {
+      "type": [
+        "string",
+        "null"
+      ]
+    }
+  }
+}

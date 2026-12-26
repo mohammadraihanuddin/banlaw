@@ -1,0 +1,16 @@
+statuses:
+  pending:
+    label: "Pending Review"
+    description: "Newly ingested record waiting for primary source verification."
+  source_verified:
+    label: "Source Verified"
+    description: "Verified against an official primary gazette, bdlaws, or Law Report publication."
+  legally_reviewed:
+    label: "Legally Reviewed"
+    description: "Vetted by an Advocate of the Supreme Court or District Bar for correct procedural context."
+  needs_correction:
+    label: "Needs Correction"
+    description: "Discrepancy detected (e.g. repealed clause, amended court fee, or citation typo)."
+  unknown:
+    label: "Unknown"
+    description: "Status undetermined or unvalidated historical entry."

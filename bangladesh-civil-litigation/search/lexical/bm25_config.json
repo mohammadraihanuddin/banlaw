@@ -1,0 +1,9 @@
+{
+  "algorithm": "BM25Okapi",
+  "parameters": {
+    "k1": 1.2,
+    "b": 0.75,
+    "epsilon": 0.25
+  },
+  "language_handling": "Multilingual joint vocabulary"
+}

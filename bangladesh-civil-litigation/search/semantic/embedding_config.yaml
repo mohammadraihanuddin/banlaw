@@ -1,0 +1,8 @@
+model_name: "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2"
+dimension: 384
+max_seq_length: 512
+similarity: "cosine"
+normalize_embeddings: true
+chunking:
+  max_characters: 1000
+  overlap_characters: 150
